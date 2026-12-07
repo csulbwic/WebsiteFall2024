@@ -23,6 +23,8 @@ import WOW25_img from "../assets/Event-Img/wow_2025.png";
 import SisterhoodSpring2026_img from "../assets/Event-Img/SisterhoodSpring2026.png";
 
 // FALL 2026 EVENT IMAGES (from most to least recent)
+import SisterhoodpitchnightFall2026_img from "../assets/Event-Img/SisterhoodpitchnightFall2026.png";
+import FriendsgivingSocialFall2026_img from "../assets/Event-Img/FriendsgivingsocialFall2026.jpg";
 import MarinaHacks6Gallery_img from "../assets/Event-Img/MarinaHacks6.0Gallery.png";
 import SpookyClaySocialFall2026_img from "../assets/Event-Img/SpookyClaySocialFall2026.jpg";
 import AIinAutomotiveIndustry_img from "../assets/Event-Img/AIinAutomotiveIndustry.jpg";
@@ -58,7 +60,8 @@ const eventImg = {
     AIinAutomotiveIndustry_img,
     SpookyClaySocialFall2026_img,
     MarinaHacks6Gallery_img,
-    //
+    FriendsgivingSocialFall2026_img,
+    SisterhoodpitchnightFall2026_img,
 }
 
 export default eventImg;

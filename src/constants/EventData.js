@@ -71,25 +71,25 @@ const Current_Event = [
 ]
 const Past_Event = [
     // 2026-2027 Events starting from most recent (top) to least recent (bottom)
-/*{
-    title:"Sisterhood Pitch Night,
-    description:"",
+{
+    title:"Sisterhood Pitch Night",
+    description:"A virtual event where sisterhood teams pitched innovative projects, including a gluten checker website for medications and a California wildfire resource allocation analysis.",
     semester:"Fall 2026",
     date:"12/1/2026",
-    EventImg:,
+    EventImg:EventImages.SisterhoodpitchnightFall2026_img,
     post_link:"https://www.instagram.com/p/DgYhPqBNJW2/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
-},*/
-/*{
+},
+{
     title:"GBM#8: Friendsgiving",
-    description:"",
+    description:"A cozy Friendsgiving celebration with bracelet making, food, and fun among WiC members.",
     semester:"Fall 2026",
     date:"11/17/2026",
-    EventImg:,
+    EventImg:EventImages.FriendsgivingSocialFall2026_img,
     post_link:"https://www.instagram.com/p/Dfnpxd_BPMv/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
-},*/
+},
 {
     title:"Marina Hacks 6.0",
-    description:"An annual beginner-friendly 24-hour hackathon where students collaborate to build innovative projects.",
+    description:"A 24-hour beginner-friendly hackathon at CSULB featuring 4 winning projects: Hot Limit (heat equity in LA), Compact Action Piano (3D piano visualizer), Phantom: The Last Ritual (horror game), and Tiny Robot LM (3.2M-parameter language model)",
     semester:"Fall 2026",
     date:"10/25/2026",
     EventImg:EventImages.MarinaHacks6Gallery_img,
