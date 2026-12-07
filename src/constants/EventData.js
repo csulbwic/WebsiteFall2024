@@ -71,6 +71,22 @@ const Current_Event = [
 ]
 const Past_Event = [
     // 2026-2027 Events starting from most recent (top) to least recent (bottom)
+/*{
+    title:"Sisterhood Pitch Night,
+    description:"",
+    semester:"Fall 2026",
+    date:"12/1/2026",
+    EventImg:,
+    post_link:"https://www.instagram.com/p/DgYhPqBNJW2/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+},*/
+/*{
+    title:"GBM#8: Friendsgiving",
+    description:"",
+    semester:"Fall 2026",
+    date:"11/17/2026",
+    EventImg:,
+    post_link:"https://www.instagram.com/p/Dfnpxd_BPMv/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+},*/
 {
     title:"Marina Hacks 6.0",
     description:"An annual beginner-friendly 24-hour hackathon where students collaborate to build innovative projects.",
